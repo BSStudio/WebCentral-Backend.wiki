@@ -1,1 +1,1 @@
-Welcome to the WebCentral-Backend wiki!
+Welcome to the BSS-WebCentral-Backend wiki!
